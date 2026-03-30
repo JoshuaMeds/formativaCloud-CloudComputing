@@ -1,0 +1,10 @@
+{
+  "name": "azure-function-nodejs",
+  "version": "1.0.0",
+  "description": "Azure Function in Node.js to return first names on POST",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
